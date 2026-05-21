@@ -1,0 +1,7 @@
+prompt_id,raw_prompt,rewritten_prompt,raw_tokens,rewritten_tokens,raw_similarity,rewritten_similarity,raw_hallucination,rewritten_hallucination
+1,What is RAG?,"Role: AI Researcher
+Context: NLP
+User query: What is RAG?",5,19,0.651595950126648,0.5023304224014282,True,True
+2,Explain transformers,"Role: AI Researcher
+Context: NLP
+User query: Explain transformers",3,16,0.6821179389953613,0.3833048641681671,True,True

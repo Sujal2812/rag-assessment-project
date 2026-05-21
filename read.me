@@ -1,0 +1,16 @@
+# Prompt Quality Benchmarking Engine
+
+## Setup
+1. `pip install -r requirements.txt`
+2. Run the full assessment: `python scripts/run_assessment.py`
+3. Run unit tests: `pytest tests/`
+
+## Features
+- Inject role/context into prompts
+- Check prompt structure (Instruction/Example keywords)
+- Token count comparison using tiktoken
+- Hallucination detection via semantic similarity
+- Benchmark original vs rewritten prompts (CSV output)
+
+## Outputs
+- CSV with similarity scores, hallucination flags, token counts.
